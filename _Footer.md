@@ -1,1 +1,0 @@
-![](https://i.postimg.cc/VvJcCRZG/BringJS.png)
