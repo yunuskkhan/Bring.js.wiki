@@ -1,2 +1,2 @@
 Welcome to the Bring.js wiki!
-![](https://i.postimg.cc/VvJcCRZG/BringJS.png)
+![](https://i.ibb.co/1T4TXmG/BringJS.png)
